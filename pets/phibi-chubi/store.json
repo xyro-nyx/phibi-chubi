@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/SantoshKurmi/antigem_pets/main/schema/store.schema.json",
+  "id": "phibi-chubi",
+  "name": "Phibi Chubi",
+  "version": "1.0.0",
+  "description": "Phibi Chubi (Phoebe chibi, Wuthering Waves) as an animated transparent picture pet.",
+  "authors": [ { "name": "kashyap-digital", "github": "kashyap-digital" } ],
+  "license": "CC-BY-4.0",
+  "tags": ["phibi-chubi","poebe","wuthering-waves","chibi","cute","animated"],
+  "emoji": "🐸",
+  "source": "https://github.com/kashyap-digital/phibi-chubi",
+  "min_app": ""
+}
