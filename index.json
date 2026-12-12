@@ -1,7 +1,7 @@
 {
   "format": "antigem-pet-index",
   "format_version": 1,
-  "repository": "kashyap-digital/phibi-chubi",
+  "repository": "xyro-nyx/phibi-chubi",
   "name": "AntiGem Pets",
   "description": "Pets for AntiGem, made by the community.",
   "pets": [
@@ -12,8 +12,8 @@
       "description": "Phibi Chubi (Phoebe chibi, Wuthering Waves) as an animated transparent picture pet.",
       "authors": [
         {
-          "name": "kashyap-digital",
-          "github": "kashyap-digital"
+          "name": "xyro-nyx",
+          "github": "xyro-nyx"
         }
       ],
       "license": "CC-BY-4.0",
@@ -26,7 +26,7 @@
         "animated"
       ],
       "emoji": "🐸",
-      "source": "https://github.com/kashyap-digital/phibi-chubi",
+      "source": "https://github.com/xyro-nyx/phibi-chubi",
       "min_app": "",
       "pixel_art": false,
       "animations": 8,
